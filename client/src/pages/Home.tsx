@@ -4,14 +4,14 @@ import { Link } from "wouter";
 import { ArrowRight, Heart, Sparkles, Stars } from "lucide-react";
 
 const assets = {
-  intro: "/memories/WhatsApp Image 2026-12-23 at 3.44.28 AM.png",
-  bunny: "/memories/WhatsApp Image 2026-12-23 at 3.44.28 AM.png",
+  intro: "/memories/WhatsApp Image 2026-12-23 at 3.44.28 AM.jpeg",
+  bunny: "/memories/WhatsApp Image 2026-12-23 at 3.44.28 AM.jpeg",
   cat: "/memories/prachi-together-2.webp",
-  floral: "/memories/apology-letter-floral_eea69303.png",
-  mark: "/memories/apology-heart-mark_a3c0678f.png",
+  floral: "/memories/apology-letter-floral_eea69303.webp",
+  mark: "/memories/apology-heart-mark_a3c0678f.webp",
   qr: "/manus-storage/prachi-apology-heart-qr_f8f7f2a7.png",
   memoryOne: "/memories/prachi-together-1.webp",
-  memoryTwo: "/memories/WhatsApp Image 2026-12-23 at 3.37.13 AM.png",
+  memoryTwo: "/memories/WhatsApp Image 2026-12-23 at 3.37.13 AM.jpeg",
 };
 
 const apologyPoints = [
@@ -161,6 +161,5 @@ export function LetterPage() {
         <div className="letter-signoff">always trying,<br /><strong>me ♡</strong></div>
       </div>
     </section>
-    <div className="letter-actions"><Link href="/" className="start-over">read it again from the top ↗</Link><a className="qr-download" href={assets.qr} download="prachi-apology-heart-qr.png">save the little heart QR ↓</a></div>
   </StoryFrame>;
 }
