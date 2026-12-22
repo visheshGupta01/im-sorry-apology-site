@@ -4,14 +4,14 @@ import { Link } from "wouter";
 import { ArrowRight, Heart, Sparkles, Stars } from "lucide-react";
 
 const assets = {
-  intro: "/manus-storage/apology-intro-hearts_7a154ad0.png",
-  bunny: "/manus-storage/apology-bunny-welcome_ab01ee67.png",
-  cat: "/manus-storage/apology-cat-sad_6f06e91c.png",
-  floral: "/manus-storage/apology-letter-floral_eea69303.png",
-  mark: "/manus-storage/apology-heart-mark_a3c0678f.png",
-  qr: "/manus-storage/nandita-apology-heart-qr_f8f7f2a7.png",
+  intro: "/memories/WhatsApp Image 2026-12-23 at 3.44.28 AM.png",
+  bunny: "/memories/WhatsApp Image 2026-12-23 at 3.44.28 AM.png",
+  cat: "/memories/prachi-together-2.webp",
+  floral: "/memories/apology-letter-floral_eea69303.png",
+  mark: "/memories/apology-heart-mark_a3c0678f.png",
+  qr: "/manus-storage/prachi-apology-heart-qr_f8f7f2a7.png",
   memoryOne: "/memories/prachi-together-1.webp",
-  memoryTwo: "/memories/prachi-together-2.webp",
+  memoryTwo: "/memories/WhatsApp Image 2026-12-23 at 3.37.13 AM.png",
 };
 
 const apologyPoints = [
