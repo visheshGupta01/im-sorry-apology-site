@@ -10,6 +10,8 @@ const assets = {
   floral: "/manus-storage/apology-letter-floral_eea69303.png",
   mark: "/manus-storage/apology-heart-mark_a3c0678f.png",
   qr: "/manus-storage/nandita-apology-heart-qr_f8f7f2a7.png",
+  memoryOne: "/memories/prachi-together-1.webp",
+  memoryTwo: "/memories/prachi-together-2.webp",
 };
 
 const apologyPoints = [
@@ -135,7 +137,7 @@ export function FromHeartPage() {
       <div className="chapter-tag chapter-tag--rose"><Heart size={13} fill="currentColor" /> chapter four</div>
       <p className="eyebrow">the part I should have said first</p>
       <h2>From my heart...</h2>
-      <div className="mini-gallery"><div className="mini-frame mini-frame--left"><img src={assets.cat} alt="Cat holding a heart" /></div><div className="mini-frame mini-frame--right"><img src={assets.bunny} alt="Bunny illustration" /></div></div>
+      <div className="mini-gallery"><div className="mini-frame mini-frame--left"><img src={assets.memoryOne} alt="A happy selfie together" /></div><div className="mini-frame mini-frame--right"><img src={assets.memoryTwo} alt="A dressed-up photo together" /></div></div>
       <p className="tap-prompt">↓ tap to see message ↓</p>
       <Link href="/letter" className="sorry-button">I'm Sorry <Heart size={18} fill="currentColor" /></Link>
     </section>
