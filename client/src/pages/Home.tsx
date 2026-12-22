@@ -157,7 +157,17 @@ export function LetterPage() {
         {!expanded ? <>
           <p className="letter-tease">For hurting you and making you feel upset, I'm truly sorry.</p>
           <button className="reveal-button" onClick={() => setExpanded(true)}>read the whole thing <ArrowRight size={15} /></button>
-        </> : <p className="letter-body">Hey Prachi, kal ki baat ke baare mein soch raha tha. I'm sorry agar meri baaton ya actions se tumhe laga ki main tum par kuch force kar raha hoon ya tumhari kindness ko galat samajh raha hoon. Mera intention tumhe uncomfortable karna kabhi nahi tha.<br /><br />Sach bolun toh tum mujhe bahut pasand ho, aur shayad isi wajah se main kabhi-kabhi cheezon ko zyada seriously le leta hoon. Tumhari smile, tumhara attitude, aur tumhara apna little world—there's something about you that genuinely pulls me in. But I also understand ki meri feelings tumhari responsibility nahi hain, aur tumhe same feel karna zaroori nahi hai.<br /><br />Main tumse attention ya chance maangne nahi aaya hoon. Bas itna kehna tha ki agar meri energy kabhi zyada ho gayi, I'm sorry. I respect what you feel, and I'll respect your space too. You're still someone I think is really special—bas ab bina kisi expectation ke.<br /><br />Aur haan, tumne bola ki tum mujhe like nahi karti… fair enough. Tumhari honesty attractive toh hai, I'll give you that. Take care.</p>}
+        </> : <p className="letter-body">Prachi, I'm really really sorry baby. ❤️ Mujhe pata hai ki uss din mujhe khud se tumhara haal puchna chahiye tha, tumse puchna chahiye tha ki tum kaisi ho, ghar pe sab kaise hain aur nani kaisi hain. Mujhe sab pata hote hue bhi ek baar tumse ye sab puchhne ka khayal nahi aaya, and I genuinely feel bad about it.
+
+Mujhe samajh aata hai ki tumhe kitna alone feel hua hoga, especially jab tum already itni kuch cheezon se deal kar rahi thi. Shayad tumhe bas itna chahiye tha ki main khud se tumhare paas aau, tumhara haal puchu, tumhe thoda comfort karu aur feel karwau ki tumhare saath main hoon. But jab tumhe meri sabse zyada zarurat thi, tab main woh nahi kar paya.
+
+Baby, I never want you to feel ki tumhari life mein kuch bhi difficult ho raha ho toh tumhe akele handle karna padega. Main chahta hoon ki tumhe kabhi mujhse apni feelings ya apni problems share karne ke liye hesitate na karna pade. Aur sirf itna hi nahi, tumhe har baar khud se batana bhi na pade ki tum theek nahi ho. I want to be the person jo khud tumhara haal puche, tumhari chhoti se chhoti baat ka dhyan rakhe aur tumhare difficult times mein tumhare saath khada rahe.
+
+I'm sorry ki uss din main tumhare liye woh nahi ban paya. Tum mere liye bohot important ho, baby, aur tumhari feelings, tumhari family aur tumse judi har cheez mere liye matter karti hai. Main kabhi nahi chahta ki tumhe meri presence ke hote hue bhi akela feel ho.
+
+I know sorry bolne se sab theek nahi ho jaata, but I really mean it. I'll be more thoughtful, more caring and more attentive towards you. I love you, and I want you to feel loved, cared for and supported, especially on the days when things aren't okay.
+
+I'm really sorry, meri jaan. Please kabhi ye mat sochna ki tumhe akele sab handle karna hai. I want to be there for you, always. ❤️</p>}
         <div className="letter-signoff">always trying,<br /><strong>me ♡</strong></div>
       </div>
     </section>
